@@ -1,0 +1,28 @@
+{
+	"name": "config-storage",
+	"main": "src/index.ts",
+	"compatibility_date": "2024-10-20",
+	"observability": {
+		"enabled": true
+	},
+	"kv_namespaces": [
+		{
+			"binding": "STORAGE",
+			"id": "81c94749e36a4ff08415ca9a842ccbaf",
+			"preview_id": "YOUR_KV_PREVIEW_NAMESPACE_ID"
+		}
+	],
+	"env": {
+		"production": {
+			"kv_namespaces": [
+				{
+					"binding": "STORAGE",
+					"id": "YOUR_KV_NAMESPACE_ID"
+				}
+			]
+		}
+	},
+	"vars": {
+		"SECRET": "yao7047508"
+	}
+}
